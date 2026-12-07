@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/mali5820k/clyth-tlsclient",
+  "repositoryName": "clyth-tlsclient",
+  "scope": "Native TLS 1.3 client with an explicitly selected trust anchor.",
+  "status": "experimental"
+}
